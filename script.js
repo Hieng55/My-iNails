@@ -36,11 +36,11 @@ sections.slice(1).forEach(section=>new IntersectionObserver(entries=>entries.for
 
 const serviceItems=[
   {title:'Manicure Services',image:'assets/c00f358bc094509da5a114cdbbc92056.jpg',items:[['Refresh · 35 mins','$39'],['Recharge · 40 mins','$49'],['Relax · 60 mins','$69']]},
-  {title:'Pedicure Services',image:'assets/nude-manicure-pedicure-summer-female-hands-feet-white-background-top-view-result-spa-salon-procedure-scaled.jpg',items:[['Refresh · 35 mins','$44'],['Recharge · 40 mins','$59'],['Relax · 60 mins','$99'],['Rejuvenate · 80 mins','$109']]},
+  {title:'Pedicure Services',image:'assets/foot-with-orange-nail-polish-resting-white-sheets-with-daisies-scaled-1.jpg',items:[['Refresh · 35 mins','$44'],['Recharge · 40 mins','$59'],['Relax · 60 mins','$99'],['Rejuvenate · 80 mins','$109']]},
   {title:'Nail Enhancement',image:'assets/white-nails-with-gold-earrings-ai-icon-scaled.jpg',items:[['Hybrid Gel','$50–$80'],['Ombre Pink & White','$55–$90'],['Gel X / Dip','$55–$70'],['Gel Builder','$60–$80']]},
-  {title:'Permanent Makeup',image:'assets/graceful-thin-fingers-girl-with-trendy-pastel-nude-manicure-fluffy-soft-sweater-cute-silver-ring-bow.jpg',items:[['Nano Hairstroke Brows','$500'],['Combo Brows','$550'],['Ombre Brows','$400'],['Eyeliner','$200–$250']]},
+  {title:'Permanent Makeup',image:'assets/beautician-hand-doing-eyebrow-tattooing-female-brows-closeup-shot.beadc991.webp',items:[['Nano Hairstroke Brows','$500'],['Combo Brows','$550'],['Ombre Brows','$400'],['Eyeliner','$200–$250']]},
   {title:"Kids' Services",image:'assets/medium-shot-girl-with-accesories-portrait-scaled.jpg',items:[['Kid Manicure · Under 12','$35'],['Kid Pedicure · Under 12','$40'],['Kid Polish · Under 12','$25']]},
-  {title:'Massage',image:'assets/creative-design-nails-female-hands-art-manicure.jpg',items:[['Foot Massage · 15 mins','$30'],['Foot Massage · 30 mins','$50'],['Hand Massage · 15 mins','$25'],['Hand Massage · 30 mins','$45']]},
+  {title:'Massage',image:'assets/healing-back-massage.jpg',items:[['Foot Massage · 15 mins','$30'],['Foot Massage · 30 mins','$50'],['Hand Massage · 15 mins','$25'],['Hand Massage · 30 mins','$45']]},
   {title:'Add-ons',image:'assets/manicurist-removal-nail-gel-polish-with-using-special-instrument-electric-manicure-drill-scaled.jpg',items:[['Heel Treatment','$20'],['Nail Designs / Longer Nails','$10+'],['Nail Take Off','$10–$20'],['French Tip / Chrome','$10+']]},
   {title:'Polish Change',image:'assets/composition-nail-care-products.jpg',items:[['Gel / Dazzle Dry Change','$25'],['Take Off Gel Polish','$5']]},
   {title:'Waxing',image:'assets/hands-beautician-apply-mask-womans-face-spa-salon-aesthetic-procedure-facial-skin-care-scaled.jpg',items:[['Brows / Lip / Chin','$10–$15'],['Underarms','$25+'],['Arms','$35–$50+'],['Legs','$60–$90+']]}
