@@ -97,7 +97,7 @@ buildReviews();
 restartReviewTimer();
 
 const galleryItems=Array.from({length:12},(_,i)=>({
-  src:`assets/gallery/${i+48}.png`,
+  src:`assets/gallery/${i+48}.jpg`,
   alt:`My iNails gallery ${i+1}`
 }));
 const galleryGrid=document.querySelector('#gallery-grid');

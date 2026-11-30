@@ -46,7 +46,7 @@ if(pageReviewCarousel){
 const pageGalleryGrid=document.querySelector('#gallery-grid');
 const pageLightbox=document.querySelector('#gallery-lightbox');
 if(pageGalleryGrid&&pageLightbox){
-  const items=Array.from({length:12},(_,i)=>({src:`assets/gallery/${i+48}.png`,alt:`My iNails gallery ${i+1}`}));
+  const items=Array.from({length:12},(_,i)=>({src:`assets/gallery/${i+48}.jpg`,alt:`My iNails gallery ${i+1}`}));
   const image=pageLightbox.querySelector('.lightbox-stage img');
   const caption=pageLightbox.querySelector('figcaption');
   const closeButton=pageLightbox.querySelector('.lightbox-close');
