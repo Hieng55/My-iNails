@@ -42,7 +42,7 @@ const serviceItems=[
   {title:"Kids' Services",image:'assets/medium-shot-girl-with-accesories-portrait-scaled.jpg',items:[['Kid Manicure · Under 12','$35'],['Kid Pedicure · Under 12','$40'],['Kid Polish · Under 12','$25']]},
   {title:'Massage',image:'assets/massage.jpg',items:[['Foot Massage · 15 mins','$30'],['Foot Massage · 30 mins','$50'],['Hand Massage · 15 mins','$25'],['Hand Massage · 30 mins','$45']]},
   {title:'Add-ons',image:'assets/manicurist-removal-nail-gel-polish-with-using-special-instrument-electric-manicure-drill-scaled.jpg',items:[['Heel Treatment','$20'],['Nail Designs / Longer Nails','$10+'],['Nail Take Off','$10–$20'],['French Tip / Chrome','$10+']]},
-  {title:'Polish Change',image:'assets/composition-nail-care-products.jpg',items:[['Gel / Dazzle Dry Change','$25'],['Take Off Gel Polish','$5']]},
+  {title:'Polish Change',image:'assets/composition-nail-care-products.jpg',items:[['Gel / Dazzle Dry Change','$25'],['Gel Removal','$5']]},
   {title:'Waxing',image:'assets/hands-beautician-apply-mask-womans-face-spa-salon-aesthetic-procedure-facial-skin-care-scaled.jpg',items:[['Brows / Lip / Chin','$10–$15'],['Underarms','$25+'],['Arms','$35–$50+'],['Legs','$60–$90+']]}
 ];
 let serviceStart=0;
