@@ -50,7 +50,7 @@ body{color:var(--espresso);background:var(--ivory);border-top-color:var(--sand)}
 .hero-slide{filter:none}.hero-shade{background:rgba(0,0,0,.48)}
 .hero-flower,.contact-ornament,.service-ornament{filter:none}
 .intro-section{background-color:#effbfa;background-image:url('assets/banner-starnail-about-home-372025.jpg')}
-.contact-panel{background:url('assets/arafed-woman-with-long-brown-hair-nails-with-brown-coat-generative-ai (1).jpg') center/cover no-repeat;background-blend-mode:normal}
+.contact-panel{background:url('assets/arafed-woman-with-long-brown-hair-nails-with-brown-coat-generative-ai (1).jpg?v=20261202-1') center/cover no-repeat;background-blend-mode:normal}
 .contact-panel-inner{background:rgba(24,25,21,.72)}
 .original-services{background-image:url('assets/composition-nail-care-products.jpg')}
 .original-services::before{background:rgba(0,8,3,.72)}
