@@ -211,3 +211,16 @@ body{color:var(--espresso);background:var(--ivory);border-top-color:var(--sand)}
 .service-card-body .luxury-mark{margin:7px auto 12px}
 .service-card-body .category-book{min-width:140px;min-height:43px;margin-top:0}
 @media(max-width:700px){.original-services{min-height:670px}.service-card-body{min-height:176px}}
+
+/* Load-time holiday promotion. */
+.promotion-popup[hidden]{display:none}
+.promotion-popup{position:fixed;z-index:1200;inset:0;display:grid;place-items:center;padding:24px;background:rgba(22,16,13,.78);backdrop-filter:blur(7px)}
+.promotion-popup-card{position:relative;width:min(520px,calc(100vw - 48px));max-height:calc(100dvh - 48px)}
+.promotion-popup-card>a{display:block;max-height:inherit;border-radius:18px;overflow:hidden;box-shadow:0 28px 80px rgba(0,0,0,.46)}
+.promotion-popup-card img{display:block;width:100%;max-height:calc(100dvh - 48px);object-fit:contain;background:#f8e8ce}
+.promotion-popup-close{position:absolute;z-index:2;top:-16px;right:-16px;display:grid;place-items:center;width:44px;height:44px;border:2px solid #fff;border-radius:50%;padding:0;background:#b8000a;color:#fff;box-shadow:0 8px 24px rgba(0,0,0,.34);cursor:pointer;transition:transform .2s ease,background .2s ease}
+.promotion-popup-close:hover,.promotion-popup-close:focus-visible{background:#8f0007;transform:scale(1.06)}
+.promotion-popup-close svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round}
+.promotion-popup-open{overflow:hidden}
+@media(max-width:600px){.promotion-popup{padding:18px}.promotion-popup-card{width:min(440px,calc(100vw - 36px));max-height:calc(100dvh - 36px)}.promotion-popup-card img{max-height:calc(100dvh - 36px)}.promotion-popup-close{top:-11px;right:-11px;width:40px;height:40px}}
+@media(prefers-reduced-motion:reduce){.promotion-popup-close{transition:none}}

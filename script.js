@@ -143,3 +143,20 @@ document.addEventListener('keydown',event=>{
   if(event.key==='ArrowLeft')showGalleryImage(galleryIndex-1);
   if(event.key==='ArrowRight')showGalleryImage(galleryIndex+1);
 });
+
+const promotionPopup=document.querySelector('#promotion-popup');
+const promotionClose=promotionPopup.querySelector('.promotion-popup-close');
+
+function closePromotion(){
+  promotionPopup.hidden=true;
+  document.body.classList.remove('promotion-popup-open');
+}
+
+promotionPopup.hidden=false;
+document.body.classList.add('promotion-popup-open');
+promotionClose.focus();
+promotionClose.addEventListener('click',closePromotion);
+promotionPopup.addEventListener('click',event=>{if(event.target===promotionPopup)closePromotion()});
+document.addEventListener('keydown',event=>{
+  if(event.key==='Escape'&&!promotionPopup.hidden)closePromotion();
+});
