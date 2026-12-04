@@ -24,7 +24,7 @@
   };
 
   document.body.classList.add('promotion-popup-open');
-  closeButton.focus();
+  closeButton.focus({ preventScroll: true });
   closeButton.addEventListener('click', closePopup);
   popup.addEventListener('click', event => {
     if (event.target === popup) closePopup();
