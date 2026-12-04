@@ -3,5 +3,5 @@ deployment:
   tasks:
     - export DEPLOYPATH=/home/$USER/public_html/
     - /bin/mkdir -p "$DEPLOYPATH"
-    - /bin/cp about.html contact.html gallery.html index.html services.html inner-page.js inner-pages.css script.js promotion-popup.js services-page.css services-page.js styles.css robots.txt sitemap.xml "$DEPLOYPATH"
+    - /bin/cp .htaccess about.html contact.html gallery.html index.html services.html inner-page.js inner-pages.css script.js promotion-popup.js services-page.css services-page.js styles.css robots.txt sitemap.xml "$DEPLOYPATH"
     - /bin/cp -R assets "$DEPLOYPATH"
